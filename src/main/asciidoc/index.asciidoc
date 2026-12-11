@@ -1,0 +1,14 @@
+= Tigase Meet Component
+Tigase Team <team@tigase.net>
+:toc:
+:toclevels: 3
+:numbered:
+:website: http://tigase.net
+
+Welcome to Tigase Meet component guide
+
+:leveloffset: 1
+
+include::text/Overview.asciidoc[]
+include::text/Configuration.asciidoc[]
+include::text/Protocol.asciidoc[]

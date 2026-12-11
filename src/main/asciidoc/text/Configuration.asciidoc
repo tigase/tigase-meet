@@ -1,0 +1,14 @@
+= Configuration
+:author: Andrzej Wójcik
+:date: 2017-03-04 11:38
+
+== Enabling feature
+
+To enable Meet feature you need to enable MeetComponent component in `etc/config.tdsl` file. To do this you need to set name of component and class implementing this component and provide an `uri` pointing to Janus instance, ie.
+
+[source,dsl]
+----
+meet () {
+    uri = 'ws://janus:8188/'
+}
+----

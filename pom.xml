@@ -12,7 +12,7 @@
         <license.inlineHeader>${inlineHeader_agpl3}</license.inlineHeader>
 
         <guide_name>Tigase_Meet</guide_name>
-        <documentation_phases.all_converters>generate-resources</documentation_phases.all_converters>
+        <documentation_phases.html>generate-resources</documentation_phases.html>
         <jackson.version>2.12.3</jackson.version>
     </properties>
 
